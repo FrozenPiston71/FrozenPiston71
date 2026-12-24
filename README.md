@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi everyone, I'm FrozenPiston71
 
-<!--
-**FrozenPiston71/FrozenPiston71** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ML engineer · Debugging something, probably
 
-Here are some ideas to get you started:
+> Probably reading docs. | AI engineer · Java & Kotlin · conversational English 🍕
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Which languages do you speak?**
+Native Dutch, conversational Vietnamese.
+
+**Any fun fact?**
+My editor config is older than some of my repos.
+
+**What do you work with?**
+SQL & PostgreSQL, C++ & Python, Elixir, C, Java & Kotlin.
+
+**What do you do?**
+I'm a ML engineer. Learning by breaking. Based in Hyderabad, India.
